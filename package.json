@@ -1,6 +1,7 @@
 {
   "name": "eldad-web-search",
   "version": "0.3.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "private": true,
   "dependencies": {
