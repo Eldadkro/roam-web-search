@@ -1,0 +1,96 @@
+.settings,
+.card,
+.foot {
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.45;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+.settings,
+.card {
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 14px;
+  padding: 14px;
+  margin: 10px 0;
+  display: grid;
+  gap: 10px;
+}
+.settings legend,
+.card strong {
+  font-weight: 600;
+}
+.settings label,
+.line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.settings input,
+.settings select,
+.settings button,
+.card button,
+.foot button {
+  font: inherit;
+  color: inherit;
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  border-radius: 8px;
+  padding: 5px 9px;
+  max-width: 100%;
+}
+.settings input[type="number"] {
+  width: 80px;
+}
+.settings button,
+.card button,
+.foot button,
+.card summary,
+.foot summary {
+  cursor: pointer;
+}
+.settings button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.settings small,
+.card small,
+.foot small {
+  font-size: 12px;
+  opacity: 0.74;
+}
+.card a,
+.foot a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.card details,
+.foot details {
+  border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  padding-top: 8px;
+}
+.card summary,
+.foot summary {
+  font-weight: 500;
+}
+.card p,
+.foot p {
+  margin: 6px 0;
+  white-space: pre-wrap;
+  max-height: 16em;
+  overflow: auto;
+}
+.foot {
+  margin: 10px 0;
+  display: grid;
+  gap: 6px;
+}
+.badge {
+  font-size: 11px;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  padding: 3px 7px;
+  border-radius: 6px;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "eldad.web-search",
+  "title": "Web Search",
+  "version": "0.3.0",
+  "description": "Search the web, read pages and check claims using Pi Web Access.",
+  "icon": "search",
+  "requires": ["pi.harness", "pi.environments", "pi.transcript", "pi.providers"]
+}

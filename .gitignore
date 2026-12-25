@@ -1,0 +1,9 @@
+node_modules/
+generated/
+.env
+.env.*
+!.env.example
+web-search.json
+.DS_Store
+*.log
+coverage/
